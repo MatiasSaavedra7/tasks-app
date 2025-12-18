@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",       // Versión de JavaScript a la que compilar
+    "module": "commonjs",     // Sistema de módulos (para Node.js/Express)
+    "outDir": "./dist",       // Carpeta de salida para los archivos .js compilados
+    "rootDir": "./src",       // Carpeta raíz de tu código fuente .ts
+    "strict": true,           // Habilita todas las verificaciones estrictas
+    "esModuleInterop": true,  // Facilita la interoperabilidad entre módulos CommonJS y ES
+    "skipLibCheck": true,     // Omite la comprobación de tipos de archivos de declaración
+    "forceConsistentCasingInFileNames": true, // Asegura el casing de archivos
+    "resolveJsonModule": true // Permite importar archivos .json
+  },
+  "include": [
+    "src/**/*"                // Incluye todos los archivos .ts dentro de la carpeta 'src'
+  ],
+  "exclude": [
+    "node_modules",           // Ignora la carpeta node_modules
+    "dist"                    // Ignora la carpeta de salida
+  ]
+}
